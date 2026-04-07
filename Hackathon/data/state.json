@@ -1,0 +1,872 @@
+{
+  "depot": {
+    "name": "Sfax Municipality Depot",
+    "lat": 34.7318138,
+    "lng": 10.7649431
+  },
+  "baskets": [
+    {
+      "id": "A-01",
+      "name": "Sfax Medina North",
+      "municipality": "Sfax",
+      "lat": 34.7332,
+      "lng": 10.7631,
+      "type": "A",
+      "full": true,
+      "fillLevel": 90,
+      "materials": [
+        "plastic"
+      ],
+      "reclamationId": "rec-017",
+      "subtype": "plastic",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "A-02",
+      "name": "Sfax Medina East",
+      "municipality": "Sfax",
+      "lat": 34.7309,
+      "lng": 10.7683,
+      "type": "A",
+      "full": true,
+      "fillLevel": 90,
+      "materials": [
+        "plastic"
+      ],
+      "reclamationId": "rec-018",
+      "subtype": "plastic",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "B-01",
+      "name": "Sfax Central",
+      "municipality": "Sfax",
+      "lat": 34.7318,
+      "lng": 10.7649,
+      "type": "B",
+      "full": true,
+      "fillLevel": 85,
+      "materials": [
+        "mixed"
+      ],
+      "reclamationId": "rec-019",
+      "subtype": "mixed",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "B-02",
+      "name": "Sfax Harbor",
+      "municipality": "Sfax",
+      "lat": 34.7297,
+      "lng": 10.7668,
+      "type": "B",
+      "full": true,
+      "fillLevel": 85,
+      "materials": [
+        "mixed"
+      ],
+      "reclamationId": "rec-020",
+      "subtype": "mixed",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "C-01",
+      "name": "Sfax North Road",
+      "municipality": "Sfax",
+      "lat": 34.7341,
+      "lng": 10.7671,
+      "type": "C",
+      "full": true,
+      "fillLevel": 95,
+      "materials": [
+        "normal"
+      ],
+      "reclamationId": null,
+      "subtype": "normal",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "C-02",
+      "name": "Sfax West District",
+      "municipality": "Sfax",
+      "lat": 34.7289,
+      "lng": 10.7612,
+      "type": "C",
+      "full": true,
+      "fillLevel": 95,
+      "materials": [
+        "normal"
+      ],
+      "reclamationId": null,
+      "subtype": "normal",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "C-03",
+      "name": "Sfax South District",
+      "municipality": "Sfax",
+      "lat": 34.7278,
+      "lng": 10.7692,
+      "type": "C",
+      "full": true,
+      "fillLevel": 90,
+      "materials": [
+        "normal"
+      ],
+      "reclamationId": null,
+      "subtype": "normal",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "A-04",
+      "name": "New Sfax Basket",
+      "municipality": "Sfax",
+      "lat": 34.736563484110775,
+      "lng": 10.764417259841295,
+      "type": "A",
+      "full": true,
+      "fillLevel": 90,
+      "materials": [
+        "plastic"
+      ],
+      "reclamationId": "rec-013",
+      "subtype": "plastic",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "A-05",
+      "name": "New Sfax Basket",
+      "municipality": "Sfax",
+      "lat": 34.7318138,
+      "lng": 10.7649431,
+      "type": "A",
+      "full": true,
+      "fillLevel": 90,
+      "materials": [
+        "plastic"
+      ],
+      "reclamationId": "rec-012",
+      "subtype": "plastic",
+      "price": 0,
+      "weightKg": 0
+    },
+    {
+      "id": "B-06",
+      "name": "New Sfax Basket",
+      "municipality": "Sfax",
+      "lat": 34.7318138,
+      "lng": 10.7649431,
+      "type": "B",
+      "full": false,
+      "fillLevel": 0,
+      "materials": [
+        "mixed"
+      ],
+      "reclamationId": null,
+      "subtype": "mixed",
+      "price": 0,
+      "weightKg": 0
+    }
+  ],
+  "companies": [
+    {
+      "id": "cmp-01",
+      "name": "EcoCycle Tunisia",
+      "acceptedTypes": [
+        "A"
+      ],
+      "acceptedMaterials": [
+        "plastic",
+        "aluminium",
+        "paper",
+        "glass"
+      ],
+      "turn": 1,
+      "active": true,
+      "username": "ecocycle",
+      "password": "ecocycle123",
+      "requiredWeightKg": 100
+    },
+    {
+      "id": "cmp-02",
+      "name": "BioPack Recovery",
+      "acceptedTypes": [
+        "A"
+      ],
+      "acceptedMaterials": [
+        "organic",
+        "sponge",
+        "paper"
+      ],
+      "turn": 2,
+      "active": true,
+      "username": "biopack",
+      "password": "biopack123",
+      "requiredWeightKg": 100
+    },
+    {
+      "id": "cmp-03",
+      "name": "MixedFlow Services",
+      "acceptedTypes": [
+        "B"
+      ],
+      "acceptedMaterials": [
+        "mixed"
+      ],
+      "turn": 1,
+      "active": true,
+      "username": "mixedflow",
+      "password": "mixedflow123",
+      "requiredWeightKg": 100
+    },
+    {
+      "id": "cmp-04",
+      "name": "Sfax Green Services",
+      "username": "sfaxgreen",
+      "password": "sfaxgreen123",
+      "acceptedTypes": [
+        "A"
+      ],
+      "acceptedMaterials": [
+        "plastic",
+        "paper"
+      ],
+      "turn": 3,
+      "active": true,
+      "requiredWeightKg": 100
+    },
+    {
+      "id": "cmp-05",
+      "name": "S1",
+      "username": "SS1",
+      "password": "S",
+      "acceptedTypes": [
+        "A"
+      ],
+      "acceptedMaterials": [
+        "plastic"
+      ],
+      "turn": 1,
+      "active": true,
+      "requiredWeightKg": 100
+    },
+    {
+      "id": "cmp-06",
+      "name": "eee",
+      "username": "eee",
+      "password": "eee",
+      "acceptedTypes": [
+        "A"
+      ],
+      "acceptedMaterials": [
+        "plastic"
+      ],
+      "turn": 1,
+      "active": true,
+      "requiredWeightKg": 100
+    }
+  ],
+  "trucks": [
+    {
+      "id": "trk-01",
+      "driver": "Amine",
+      "capacity": 12,
+      "available": true,
+      "base": "Sfax"
+    },
+    {
+      "id": "trk-02",
+      "driver": "Nour",
+      "capacity": 10,
+      "available": true,
+      "base": "Sfax"
+    },
+    {
+      "id": "trk-03",
+      "driver": "Sami",
+      "capacity": 14,
+      "available": false,
+      "base": "Sfax"
+    }
+  ],
+  "workers": [
+    {
+      "id": "wrk-01",
+      "name": "Hatem",
+      "role": "Supervisor",
+      "active": true
+    },
+    {
+      "id": "wrk-02",
+      "name": "Meriem",
+      "role": "Dispatcher",
+      "active": true
+    },
+    {
+      "id": "wrk-03",
+      "name": "Yassine",
+      "role": "Truck Operator",
+      "active": true
+    }
+  ],
+  "reclamations": [
+    {
+      "id": "mrec-002",
+      "basketId": "mbk-003",
+      "basketIds": [
+        "mbk-003",
+        "mbk-004",
+        "mbk-005",
+        "mbk-006"
+      ],
+      "basketName": "plastic, Org, Alm, Glass",
+      "basketType": "P1, P2, P4, P5",
+      "merchantId": "usr-001",
+      "merchantName": "Client",
+      "merchantUsername": "Client",
+      "status": "completed",
+      "source": "merchant",
+      "requestedAt": "2026-04-07T06:19:37.672Z",
+      "sentAt": "2026-04-07T06:19:37.672Z",
+      "qrToken": "6db9d417cf23367365849cec748cc71b363180af67ce739c",
+      "qrPayload": "MOBILE:mrec-002:usr-001:6db9d417cf23367365849cec748cc71b363180af67ce739c",
+      "points": 49,
+      "note": "Reclamation mobile de Client.",
+      "completedAt": "2026-04-07T06:21:53.062Z",
+      "ramasseurId": "rms-003",
+      "ramasseurName": "CH1"
+    },
+    {
+      "id": "mrec-001",
+      "basketId": "mbk-000",
+      "basketIds": [
+        "mbk-000",
+        "mbk-001",
+        "mbk-002"
+      ],
+      "basketName": "PLASTIC, COFFEE, PAPER",
+      "basketType": "P1, P2, P3",
+      "merchantId": "usr-000",
+      "merchantName": "PLAYA",
+      "merchantUsername": "PLAYA",
+      "status": "completed",
+      "source": "merchant",
+      "requestedAt": "2026-04-07T02:47:00.944Z",
+      "sentAt": "2026-04-07T02:47:00.944Z",
+      "qrToken": "b1dc142dc7017a43359eea0abd85579038f5139823531b20",
+      "qrPayload": "MOBILE:mrec-001:usr-000:b1dc142dc7017a43359eea0abd85579038f5139823531b20",
+      "points": 34,
+      "note": "Reclamation mobile de PLAYA.",
+      "completedAt": "2026-04-07T02:48:28.591Z",
+      "ramasseurId": "rms-000",
+      "ramasseurName": "ramesseur"
+    },
+    {
+      "id": "mrec-000",
+      "basketId": "mbk-000",
+      "basketIds": [
+        "mbk-000",
+        "mbk-001"
+      ],
+      "basketName": "PLASTIC, COFFEE",
+      "basketType": "P1, P2",
+      "merchantId": "usr-000",
+      "merchantName": "PLAYA",
+      "merchantUsername": "PLAYA",
+      "status": "completed",
+      "source": "merchant",
+      "requestedAt": "2026-04-07T01:59:47.221Z",
+      "sentAt": "2026-04-07T01:59:47.221Z",
+      "qrToken": "38fc6e26f22a2c36e57393e1f0618bb11b84e15f1a2d9182",
+      "qrPayload": "MOBILE:mrec-000:usr-000:38fc6e26f22a2c36e57393e1f0618bb11b84e15f1a2d9182",
+      "points": 26,
+      "note": "Reclamation mobile de PLAYA.",
+      "completedAt": "2026-04-07T02:41:16.398Z",
+      "ramasseurId": "rms-000",
+      "ramasseurName": "ramesseur"
+    },
+    {
+      "id": "rec-023",
+      "basketId": "B-06",
+      "companyId": "cmp-03",
+      "status": "completed",
+      "requestedAt": "2026-04-05T18:31:06.543Z",
+      "sentAt": "2026-04-05T18:31:06.543Z",
+      "note": "Attribuee a MixedFlow Services selon le type B.",
+      "tourId": null,
+      "sourceType": "B",
+      "basketWeightKg": 102,
+      "requiredWeightKg": 100,
+      "leftoverKg": 0,
+      "completedAt": "2026-04-05T18:31:27.967Z"
+    },
+    {
+      "id": "rec-022",
+      "basketId": "B-06",
+      "companyId": "cmp-03",
+      "status": "completed",
+      "requestedAt": "2026-04-05T18:21:15.085Z",
+      "sentAt": "2026-04-05T18:21:15.085Z",
+      "note": "Attribuee a MixedFlow Services selon le type B.",
+      "tourId": null,
+      "sourceType": "B",
+      "basketWeightKg": 102,
+      "requiredWeightKg": 100,
+      "leftoverKg": 0,
+      "completedAt": "2026-04-05T18:30:29.371Z"
+    },
+    {
+      "id": "rec-021",
+      "basketId": "B-06",
+      "companyId": "cmp-03",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:53:03.186Z",
+      "sentAt": "2026-04-05T17:53:03.186Z",
+      "note": "Attribu... ? MixedFlow Services selon le type B.",
+      "completedAt": "2026-04-05T17:54:42.250Z"
+    },
+    {
+      "id": "rec-020",
+      "basketId": "B-02",
+      "companyId": "cmp-03",
+      "status": "sent",
+      "requestedAt": "2026-04-05T17:52:45.048Z",
+      "sentAt": "2026-04-05T17:52:45.048Z",
+      "note": "Attribu... ? MixedFlow Services selon le type B."
+    },
+    {
+      "id": "rec-019",
+      "basketId": "B-01",
+      "companyId": "cmp-03",
+      "status": "sent",
+      "requestedAt": "2026-04-05T17:52:43.592Z",
+      "sentAt": "2026-04-05T17:52:43.592Z",
+      "note": "Attribu... ? MixedFlow Services selon le type B."
+    },
+    {
+      "id": "rec-018",
+      "basketId": "A-02",
+      "companyId": "cmp-01",
+      "status": "sent",
+      "requestedAt": "2026-04-05T17:52:38.240Z",
+      "sentAt": "2026-04-05T17:52:38.240Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A."
+    },
+    {
+      "id": "rec-017",
+      "basketId": "A-01",
+      "companyId": "cmp-01",
+      "status": "sent",
+      "requestedAt": "2026-04-05T17:52:36.364Z",
+      "sentAt": "2026-04-05T17:52:36.364Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A."
+    },
+    {
+      "id": "rec-016",
+      "basketId": "A-01",
+      "companyId": "cmp-01",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:38:15.424Z",
+      "sentAt": "2026-04-05T17:38:15.424Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A.",
+      "completedAt": "2026-04-05T17:41:40.814Z"
+    },
+    {
+      "id": "rec-015",
+      "basketId": "B-01",
+      "companyId": "cmp-03",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:31:43.933Z",
+      "sentAt": "2026-04-05T17:31:43.933Z",
+      "note": "Attribu... ? MixedFlow Services selon le type B.",
+      "completedAt": "2026-04-05T17:43:15.568Z"
+    },
+    {
+      "id": "rec-014",
+      "basketId": "A-02",
+      "companyId": "cmp-01",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:31:43.932Z",
+      "sentAt": "2026-04-05T17:31:43.932Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A.",
+      "completedAt": "2026-04-05T17:45:35.604Z"
+    },
+    {
+      "id": "rec-013",
+      "basketId": "A-04",
+      "companyId": "cmp-01",
+      "status": "sent",
+      "requestedAt": "2026-04-05T17:31:19.856Z",
+      "sentAt": "2026-04-05T17:31:19.856Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A."
+    },
+    {
+      "id": "rec-012",
+      "basketId": "A-05",
+      "companyId": "cmp-01",
+      "status": "sent",
+      "requestedAt": "2026-04-05T17:30:58.333Z",
+      "sentAt": "2026-04-05T17:30:58.333Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A."
+    },
+    {
+      "id": "rec-011",
+      "basketId": "A-01",
+      "companyId": "cmp-01",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:30:52.224Z",
+      "sentAt": "2026-04-05T17:30:52.224Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A.",
+      "completedAt": "2026-04-05T17:32:09.735Z"
+    },
+    {
+      "id": "rec-010",
+      "basketId": "A-04",
+      "companyId": "cmp-01",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:20:15.752Z",
+      "sentAt": "2026-04-05T17:20:15.752Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A.",
+      "completedAt": "2026-04-05T17:21:19.147Z"
+    },
+    {
+      "id": "rec-009",
+      "basketId": "A-01",
+      "companyId": "cmp-01",
+      "status": "completed",
+      "requestedAt": "2026-04-05T17:19:40.819Z",
+      "sentAt": "2026-04-05T17:19:40.819Z",
+      "note": "Attribu... ? EcoCycle Tunisia selon le type A.",
+      "completedAt": "2026-04-05T17:21:36.680Z"
+    },
+    {
+      "id": "rec-008",
+      "basketId": "B-02",
+      "companyId": "cmp-03",
+      "status": "completed",
+      "requestedAt": "2026-04-04T19:15:13.153Z",
+      "sentAt": "2026-04-04T19:15:13.153Z",
+      "note": "Matched with MixedFlow Services based on type B.",
+      "completedAt": "2026-04-05T16:09:15.375Z"
+    }
+  ],
+  "sequences": {
+    "basketCounter": 7,
+    "reclamationCounter": 24,
+    "companyCounter": 7,
+    "truckCounter": 4,
+    "workerCounter": 5,
+    "userCounter": 2,
+    "ramasseurCounter": 4,
+    "userBasketCounter": 7,
+    "userReclamationCounter": 3
+  },
+  "depotStock": {
+    "A": 0,
+    "B": 4,
+    "C": 0
+  },
+  "turnPointer": {
+    "A": 2,
+    "B": 0
+  },
+  "users": [
+    {
+      "id": "usr-000",
+      "role": "merchant",
+      "name": "PLAYA",
+      "cin": "12121212",
+      "location": "SFAX",
+      "username": "PLAYA",
+      "password": "123",
+      "points": 60,
+      "active": true,
+      "baskets": [
+        {
+          "id": "mbk-000",
+          "name": "PLASTIC",
+          "material": "plastic",
+          "full": false,
+          "status": "collected",
+          "points": 10,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T01:56:23.158Z",
+          "updatedAt": "2026-04-07T02:48:28.591Z"
+        },
+        {
+          "id": "mbk-001",
+          "name": "COFFEE",
+          "material": "organic",
+          "full": false,
+          "status": "collected",
+          "points": 16,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T01:56:40.540Z",
+          "updatedAt": "2026-04-07T02:48:28.591Z"
+        },
+        {
+          "id": "mbk-002",
+          "name": "PAPER",
+          "material": "paper",
+          "full": false,
+          "status": "collected",
+          "points": 8,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T02:46:27.420Z",
+          "updatedAt": "2026-04-07T02:48:28.591Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "hist-1775530108591-mrec-001",
+          "type": "reclamation-completed",
+          "reclamationId": "mrec-001",
+          "ramasseurName": "ramesseur",
+          "points": 34,
+          "completedAt": "2026-04-07T02:48:28.591Z"
+        },
+        {
+          "id": "hist-1775530020944-mrec-001",
+          "type": "reclamation-created",
+          "reclamationId": "mrec-001",
+          "basketIds": [
+            "mbk-000",
+            "mbk-001",
+            "mbk-002"
+          ],
+          "points": 34,
+          "qrPayload": "MOBILE:mrec-001:usr-000:b1dc142dc7017a43359eea0abd85579038f5139823531b20",
+          "createdAt": "2026-04-07T02:47:00.944Z"
+        },
+        {
+          "id": "hist-1775529987420-mbk-002",
+          "type": "basket-created",
+          "basketId": "mbk-002",
+          "basketName": "PAPER",
+          "material": "paper",
+          "points": 8,
+          "createdAt": "2026-04-07T02:46:27.420Z"
+        },
+        {
+          "id": "hist-1775529676398-mrec-000",
+          "type": "reclamation-completed",
+          "reclamationId": "mrec-000",
+          "ramasseurName": "ramesseur",
+          "points": 26,
+          "completedAt": "2026-04-07T02:41:16.398Z"
+        },
+        {
+          "id": "hist-1775527187221-mrec-000",
+          "type": "reclamation-created",
+          "reclamationId": "mrec-000",
+          "basketIds": [
+            "mbk-000",
+            "mbk-001"
+          ],
+          "points": 26,
+          "qrPayload": "MOBILE:mrec-000:usr-000:38fc6e26f22a2c36e57393e1f0618bb11b84e15f1a2d9182",
+          "createdAt": "2026-04-07T01:59:47.221Z"
+        },
+        {
+          "id": "hist-1775527000540-mbk-001",
+          "type": "basket-created",
+          "basketId": "mbk-001",
+          "basketName": "COFFEE",
+          "material": "organic",
+          "points": 16,
+          "createdAt": "2026-04-07T01:56:40.540Z"
+        },
+        {
+          "id": "hist-1775526983158-mbk-000",
+          "type": "basket-created",
+          "basketId": "mbk-000",
+          "basketName": "PLASTIC",
+          "material": "plastic",
+          "points": 10,
+          "createdAt": "2026-04-07T01:56:23.158Z"
+        }
+      ],
+      "createdAt": "2026-04-07T01:54:35.762Z"
+    },
+    {
+      "id": "usr-001",
+      "role": "merchant",
+      "name": "Client",
+      "cin": "12343212",
+      "location": "Sfax",
+      "username": "Client",
+      "password": "Client",
+      "points": 49,
+      "active": true,
+      "baskets": [
+        {
+          "id": "mbk-003",
+          "name": "plastic",
+          "material": "plastic",
+          "full": false,
+          "status": "collected",
+          "points": 10,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T06:17:51.652Z",
+          "updatedAt": "2026-04-07T06:21:53.062Z"
+        },
+        {
+          "id": "mbk-004",
+          "name": "Org",
+          "material": "organic",
+          "full": false,
+          "status": "collected",
+          "points": 16,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T06:18:03.224Z",
+          "updatedAt": "2026-04-07T06:21:53.062Z"
+        },
+        {
+          "id": "mbk-005",
+          "name": "Alm",
+          "material": "aluminium",
+          "full": false,
+          "status": "collected",
+          "points": 14,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T06:18:12.677Z",
+          "updatedAt": "2026-04-07T06:21:53.062Z"
+        },
+        {
+          "id": "mbk-006",
+          "name": "Glass",
+          "material": "glass",
+          "full": false,
+          "status": "collected",
+          "points": 9,
+          "reclamationId": null,
+          "qrPayload": null,
+          "createdAt": "2026-04-07T06:18:20.269Z",
+          "updatedAt": "2026-04-07T06:21:53.062Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "hist-1775542913062-mrec-002",
+          "type": "reclamation-completed",
+          "reclamationId": "mrec-002",
+          "ramasseurName": "CH1",
+          "points": 49,
+          "completedAt": "2026-04-07T06:21:53.062Z"
+        },
+        {
+          "id": "hist-1775542777672-mrec-002",
+          "type": "reclamation-created",
+          "reclamationId": "mrec-002",
+          "basketIds": [
+            "mbk-003",
+            "mbk-004",
+            "mbk-005",
+            "mbk-006"
+          ],
+          "points": 49,
+          "qrPayload": "MOBILE:mrec-002:usr-001:6db9d417cf23367365849cec748cc71b363180af67ce739c",
+          "createdAt": "2026-04-07T06:19:37.672Z"
+        },
+        {
+          "id": "hist-1775542700269-mbk-006",
+          "type": "basket-created",
+          "basketId": "mbk-006",
+          "basketName": "Glass",
+          "material": "glass",
+          "points": 9,
+          "createdAt": "2026-04-07T06:18:20.269Z"
+        },
+        {
+          "id": "hist-1775542692677-mbk-005",
+          "type": "basket-created",
+          "basketId": "mbk-005",
+          "basketName": "Alm",
+          "material": "aluminium",
+          "points": 14,
+          "createdAt": "2026-04-07T06:18:12.677Z"
+        },
+        {
+          "id": "hist-1775542683224-mbk-004",
+          "type": "basket-created",
+          "basketId": "mbk-004",
+          "basketName": "Org",
+          "material": "organic",
+          "points": 16,
+          "createdAt": "2026-04-07T06:18:03.224Z"
+        },
+        {
+          "id": "hist-1775542671652-mbk-003",
+          "type": "basket-created",
+          "basketId": "mbk-003",
+          "basketName": "plastic",
+          "material": "plastic",
+          "points": 10,
+          "createdAt": "2026-04-07T06:17:51.652Z"
+        }
+      ],
+      "createdAt": "2026-04-07T06:17:36.941Z"
+    }
+  ],
+  "ramasseurs": [
+    {
+      "id": "rms-000",
+      "role": "ramasseur",
+      "name": "ramesseur",
+      "cin": "1212121213",
+      "location": "Sfax",
+      "username": "ram",
+      "password": "123",
+      "active": true,
+      "createdAt": "2026-04-07T02:05:50.098Z"
+    },
+    {
+      "id": "rms-001",
+      "role": "ramasseur",
+      "name": "A",
+      "cin": "11111111",
+      "location": "Sfax",
+      "username": "A",
+      "password": "AA",
+      "active": true,
+      "createdAt": "2026-04-07T05:08:55.515Z"
+    },
+    {
+      "id": "rms-002",
+      "role": "ramasseur",
+      "name": "S",
+      "cin": "12121212",
+      "location": "Sfax",
+      "username": "S",
+      "password": "S",
+      "active": true,
+      "createdAt": "2026-04-07T05:48:32.534Z"
+    },
+    {
+      "id": "rms-003",
+      "role": "ramasseur",
+      "name": "CH1",
+      "cin": "12345678",
+      "location": "Sfax",
+      "username": "C1",
+      "password": "1234",
+      "active": true,
+      "createdAt": "2026-04-07T06:15:42.484Z"
+    }
+  ],
+  "userReclamations": []
+}

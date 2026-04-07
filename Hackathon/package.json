@@ -1,0 +1,12 @@
+{
+  "name": "tunisia-municipality-waste-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "react": "^19.2.4"
+  }
+}
